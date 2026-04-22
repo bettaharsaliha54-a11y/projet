@@ -1,0 +1,9 @@
+from sqlalchemy import Column, Integer, String
+from app.config.database import Base
+
+class Sexe(Base):
+    __tablename__ = "sexe"
+
+    id = Column(Integer, primary_key=True)
+    nom_fr = Column(String(20), nullable=False)
+    nom_ar = Column(String(20), nullable=False)

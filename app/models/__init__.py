@@ -1,0 +1,1 @@
+from .type_batiment import TypeBatiment
